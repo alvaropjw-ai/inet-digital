@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-inet-teal: #0D9488;
+  --color-inet-teal-dark: #0F766E;
+  --color-inet-teal-light: #CCFBF1;
+  --color-inet-charcoal: #111827;
+  --color-inet-white: #FFFFFF;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    color: #111827;
+    background-color: #FFFFFF;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
